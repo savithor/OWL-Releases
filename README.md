@@ -29,7 +29,7 @@
 
 ### حریم خصوصی
 
-تنظیمات، یادداشت‌ها و کارها روی همین دستگاه می‌مانند. حساب کاربری و آمارگیری ندارد. آب‌وهوا از [Open-Meteo](https://open-meteo.com) گرفته می‌شود.
+تنظیمات، یادداشت‌ها و کارها روی همین دستگاه می‌مانند. حساب کاربری و آمارگیری ندارد. آب‌وهوا از [Open-Meteo](https://open-meteo.com) گرفته می‌شود. برای خبر دادن نسخه‌ی جدید، روزی یک بار فقط شماره‌ی نسخه از گیت‌هاب خوانده می‌شود و می‌شود خاموشش کرد.
 
 </div>
 
@@ -56,7 +56,7 @@ Don't remove the extension or use a different folder, or your settings are lost 
 
 ### Privacy
 
-Settings, notes and tasks stay on your device. There is no account and no analytics. Weather comes from [Open-Meteo](https://open-meteo.com).
+Settings, notes and tasks stay on your device. There is no account and no analytics. Weather comes from [Open-Meteo](https://open-meteo.com). To announce new versions, OWL reads only the latest version number from GitHub once a day; you can turn this off.
 
 ## Included fonts
 
